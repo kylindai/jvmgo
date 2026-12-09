@@ -1,0 +1,12 @@
+**/.idea
+**/.DS_Store
+
+**/bin/
+**/dist/
+**/vendor/
+
+*.exe
+*.dll
+*.so
+*.dylib
+
