@@ -1,7 +1,7 @@
 {
     "configurations": [
         {
-            "name": "Debug built binary",
+            "name": "ch01",
             "type": "go",
             "request": "launch",
             "mode": "exec",
