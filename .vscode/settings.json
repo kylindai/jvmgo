@@ -1,0 +1,10 @@
+{
+    "go.goroot": "/some/wrong/path",
+    "go.alternateTools": {
+        "go": "...",
+        "gopls": "..."
+    },
+    "go.gopath": "...",
+    "go.toolsGopath": "...",
+    "go.useLanguageServer": false
+}
