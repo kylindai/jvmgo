@@ -1,5 +1,17 @@
+# pwd
+> jvmgo git:(main)
+
 # init
 go mod init
 
 # build for each chapter
 go build -o bin/ch01 ./ch01
+go build -o bin/ch02 ./ch02
+
+# compile java
+javac java/HelloWorld.java
+# run java class
+java -cp java HelloWorld
+
+# run ch02 read class
+./bin/ch02 -cp java HelloWorld
