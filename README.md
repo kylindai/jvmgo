@@ -7,9 +7,11 @@ go mod init
 # build for each chapter
 go build -o bin/ch01 ./ch01
 go build -o bin/ch02 ./ch02
+go build -o bin/ch03 ./ch03
 
-# compile java
+# compile java 
 javac java/HelloWorld.java
+
 # run java class
 java -cp java HelloWorld
 
