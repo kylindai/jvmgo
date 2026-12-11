@@ -15,3 +15,6 @@ java -cp java HelloWorld
 
 # run ch02 read class
 ./bin/ch02 -cp java HelloWorld
+
+# run ch03 load class
+./bin/ch03 -cp java ClassFileTest
