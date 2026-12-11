@@ -20,3 +20,10 @@ java -jar bin/classpy.jar
 ./bin/ch02 -cp java HelloWorld
 # run ch03 load class
 ./bin/ch03 -cp java ClassFileTest
+
+# new chapter
+mkdir ch05 ch05/classpath ch05/classfile ch05/rtda
+cp ch04/*.go ch05
+cp ch04/classpath/*.go ch05/classpath
+cp ch04/classfile/*.go ch05/classfile
+cp ch04/rtda/*.go ch05/rtda
