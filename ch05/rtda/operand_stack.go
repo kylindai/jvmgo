@@ -70,3 +70,15 @@ func (self *OperandStack) PopRef() *Object {
 	self.slots[self.size].ref = nil // to help GC
 	return ref
 }
+
+func (self *OperandStack) PushSlot(slot Slot) {
+	self.slots[self.size] = slot
+	self.size++
+}
+
+func (self *OperandStack) PopSlot() Slot {
+	self.size--
+	slot := self.slots[self.size]
+	self.slots[self.size] = Slot{} // to help GC
+	return slot
+}
