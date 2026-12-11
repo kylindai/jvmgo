@@ -37,12 +37,12 @@ func newConstantInfo(tag uint8, cp ConstantPool) ConstantInfo {
 		return &ConstantInterfaceMethodrefInfo{cp: cp}
 	case CONSTANT_NameAndType:
 		return &ConstantNameAndTypeInfo{}
-	case CONSTANT_MethodHandle:
-		return &ConstantMethodHandleInfo{}
-	case CONSTANT_MethodType:
-		return &ConstantMethodTypeInfo{}
-	case CONSTANT_InvokeDynamic:
-		return &ConstantInvokeDynamicInfo{}
+	// case CONSTANT_MethodHandle:
+	// 	return &ConstantMethodHandleInfo{}
+	// case CONSTANT_MethodType:
+	// 	return &ConstantMethodTypeInfo{}
+	// case CONSTANT_InvokeDynamic:
+	// 	return &ConstantInvokeDynamicInfo{}
 	default:
 		panic("java.lang.ClassFormatError: constant pool tag!")
 	}
@@ -70,7 +70,7 @@ func (self ConstantPool) getConstantInfo(index uint16) ConstantInfo {
 
 func (self ConstantPool) getNameAndType(index uint16) (string, string) {
 	nameAndTypeInfo := self.getConstantInfo(index).(*ConstantNameAndTypeInfo)
-	return self.getUtf8(nameAndTypeInfo.nameIndex), self.getUtf8(nameAndTypeInfo.descIndex)
+	return self.getUtf8(nameAndTypeInfo.nameIndex), self.getUtf8(nameAndTypeInfo.descriptorIndex)
 }
 
 func (self ConstantPool) getClassName(index uint16) string {
@@ -80,5 +80,5 @@ func (self ConstantPool) getClassName(index uint16) string {
 
 func (self ConstantPool) getUtf8(index uint16) string {
 	utf8Info := self.getConstantInfo(index).(*ConstantUtf8Info)
-	return utf8Info.str
+	return utf8Info.val
 }
