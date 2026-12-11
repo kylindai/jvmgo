@@ -9,6 +9,11 @@ public class ClassFileTest {
     public static final float PI = 3.1415926f;
     public static final double E = 2.71828;
 
+    public static float circumference(float r) {
+        float area = 2 * PI * r;
+        return area;
+    }
+
     public static void main(String[] args) throws RuntimeException {
         System.out.println("Hello, World!");
     }
