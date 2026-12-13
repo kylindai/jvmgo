@@ -21,6 +21,18 @@
                 "java",
                 "HelloWorld"
             ]
+        },
+        {
+            "name": "ch05",
+            "type": "go",
+            "request": "launch",
+            "mode": "exec",
+            "program": "${workspaceFolder}/bin/ch05",
+            "args": [
+                "-cp",
+                "java",
+                "GaussTest"
+            ]
         }
     ]
 }
