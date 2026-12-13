@@ -19,6 +19,10 @@ func (self *Thread) SetPC(pc int) {
 	self.pc = pc
 }
 
+func (self *Thread) NewFrame(maxLocals, maxStack uint) *Frame {
+	return newFrame(self, maxLocals, maxStack)
+}
+
 func (self *Thread) PushFrame(frame *Frame) {
 	self.stack.push(frame)
 }
