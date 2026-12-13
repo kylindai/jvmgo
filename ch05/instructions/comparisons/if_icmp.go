@@ -12,3 +12,11 @@ type IF_ICMPLE struct { base.BranchInstruction }
 type IF_ICMPGT struct { base.BranchInstruction }
 type IF_ICMPGE struct { base.BranchInstruction }
 
+func (self *IF_ICMPEQ) Execute(frame * rtda.Frame) {
+	stack := frame.OperandStack()
+	val2 := stack.PopInt()
+	val1 := stack.PopInt()
+	if val1 != val2 {
+		base.Branch(frame, self.Offset)
+	}
+}
