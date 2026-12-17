@@ -5,7 +5,7 @@ import (
 	"jvmgo/ch06/rtda"
 )
 
-type ILOAD struct{ base.Index8Instruction }
+type ILOAD struct { base.Index8Instruction }
 type ILOAD_0 struct{ base.NoOperandsInstruction }
 type ILOAD_1 struct{ base.NoOperandsInstruction }
 type ILOAD_2 struct{ base.NoOperandsInstruction }
